@@ -9,13 +9,6 @@
         "rootDir": "src",
         "outDir": "dist"
     },
-    "include": [
-        "src/**/*.ts"
-    ],
-    "exclude": [
-        "node_modules",
-        "dist",
-        "src/__tests__/**",
-        "src/**/*.test.ts"
-    ]
+    "include": ["src/**/*.ts"],
+    "exclude": ["node_modules", "dist", "src/__tests__/**", "src/**/*.test.ts"]
 }

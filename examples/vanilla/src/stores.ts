@@ -55,7 +55,10 @@ export const useTodoStore = defineStore('todos', {
          */
         async seed() {
             await new Promise((resolve) => setTimeout(resolve, 400));
-            for (const text of ['Read the docs', 'Ship a container per request']) {
+            for (const text of [
+                'Read the docs',
+                'Ship a container per request',
+            ]) {
                 this.items.push({ id: this.nextId++, text, done: false });
             }
         },

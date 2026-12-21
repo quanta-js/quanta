@@ -1,0 +1,8 @@
+dist
+dist-ssr
+dist-server
+coverage
+.astro
+.next
+CHANGELOG.md
+pnpm-lock.yaml

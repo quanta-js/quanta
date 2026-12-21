@@ -9,13 +9,13 @@ Framework-agnostic reactive stores for JavaScript and TypeScript: typed stores, 
 
 Use it on its own, or with the bindings for your framework:
 
-| Framework | Package | Guide |
-| --- | --- | --- |
-| React | [`@quantajs/react`](https://www.npmjs.com/package/@quantajs/react) | [React](https://quantajs.com/docs/integration/react-integration) |
-| Vue | [`@quantajs/vue`](https://www.npmjs.com/package/@quantajs/vue) | [Vue](https://quantajs.com/docs/integration/vue-integration) |
-| Svelte | [`@quantajs/svelte`](https://www.npmjs.com/package/@quantajs/svelte) | [Svelte](https://quantajs.com/docs/integration/svelte-integration) |
-| Lit | [`@quantajs/lit`](https://www.npmjs.com/package/@quantajs/lit) | [Lit](https://quantajs.com/docs/integration/lit-integration) |
-| Astro | [`@quantajs/astro`](https://www.npmjs.com/package/@quantajs/astro) | [Astro](https://quantajs.com/docs/integration/astro-integration) |
+| Framework | Package                                                              | Guide                                                              |
+| --------- | -------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| React     | [`@quantajs/react`](https://www.npmjs.com/package/@quantajs/react)   | [React](https://quantajs.com/docs/integration/react-integration)   |
+| Vue       | [`@quantajs/vue`](https://www.npmjs.com/package/@quantajs/vue)       | [Vue](https://quantajs.com/docs/integration/vue-integration)       |
+| Svelte    | [`@quantajs/svelte`](https://www.npmjs.com/package/@quantajs/svelte) | [Svelte](https://quantajs.com/docs/integration/svelte-integration) |
+| Lit       | [`@quantajs/lit`](https://www.npmjs.com/package/@quantajs/lit)       | [Lit](https://quantajs.com/docs/integration/lit-integration)       |
+| Astro     | [`@quantajs/astro`](https://www.npmjs.com/package/@quantajs/astro)   | [Astro](https://quantajs.com/docs/integration/astro-integration)   |
 
 ## Install
 

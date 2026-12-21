@@ -27,7 +27,11 @@ for (const pkgName of packages) {
         const pkgJson = JSON.parse(fs.readFileSync(pkgPath, 'utf8'));
         let hasChanged = false;
 
-        const dependencyFields = ['dependencies', 'peerDependencies', 'devDependencies'];
+        const dependencyFields = [
+            'dependencies',
+            'peerDependencies',
+            'devDependencies',
+        ];
 
         for (const field of dependencyFields) {
             if (pkgJson[field]) {
@@ -35,7 +39,9 @@ for (const pkgName of packages) {
                     if (version === 'workspace:*' && versionMap[dep]) {
                         pkgJson[field][dep] = `^${versionMap[dep]}`;
                         hasChanged = true;
-                        console.log(`🔗 Resolved ${pkgJson.name} -> ${dep}: workspace:* -> ^${versionMap[dep]}`);
+                        console.log(
+                            `🔗 Resolved ${pkgJson.name} -> ${dep}: workspace:* -> ^${versionMap[dep]}`,
+                        );
                     }
                 }
             }

@@ -16,14 +16,14 @@ to `<QuantaProvider>`, and `<QuantaDevTools>` mounted alongside the app.
 
 `src/App.tsx` exercises every React hook the package ships:
 
-| Hook | Where |
-|---|---|
-| `useQuanta` | `CartSummary`, `CheckoutButton` — full store, subscribed |
-| `useQuantaValue` | `ItemCount` — a selector, fine-grained subscription |
-| `useQuantaActions` | `AddItemForm`, `TaxTotal` — resolves without subscribing |
-| `useComputed` | `TaxTotal` — a cached derivation |
-| `useWatch` | `CartToast` — a side effect on a watched value |
-| `useLocalStore` | `Wizard` (rendered twice) — container scoped to the component instance |
+| Hook               | Where                                                                  |
+| ------------------ | ---------------------------------------------------------------------- |
+| `useQuanta`        | `CartSummary`, `CheckoutButton` — full store, subscribed               |
+| `useQuantaValue`   | `ItemCount` — a selector, fine-grained subscription                    |
+| `useQuantaActions` | `AddItemForm`, `TaxTotal` — resolves without subscribing               |
+| `useComputed`      | `TaxTotal` — a cached derivation                                       |
+| `useWatch`         | `CartToast` — a side effect on a watched value                         |
+| `useLocalStore`    | `Wizard` (rendered twice) — container scoped to the component instance |
 
 `CheckoutButton` calls a fake-network async action to drive its `pending`,
 `error` and `abort()` state in a real component, not just a unit test.

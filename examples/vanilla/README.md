@@ -16,7 +16,7 @@ pnpm --filter example-vanilla dev
 `index.html` + `src/main.ts` — a small page with three sections:
 
 - **Two counters**, each resolved from the same `defineStore` definition
-  against a *different* `createContainer()`. Bumping one never touches the
+  against a _different_ `createContainer()`. Bumping one never touches the
   other — containers are the unit of isolation, and you get it without any
   provider or framework glue.
 - **Todos** — getters, an async action (`seed()`), and `watch()` observing
@@ -24,7 +24,7 @@ pnpm --filter example-vanilla dev
   `persist: { adapter: new LocalStorageAdapter(...) } }`, so the list
   survives a reload.
 - **Reactivity primitives** — `reactive`, `computed`, `watch(..., { deep:
-  true })`, `effect`, `batchEffects` and `effectScope` used with no store at
+true })`, `effect`, `batchEffects` and `effectScope` used with no store at
   all. This is the layer `defineStore` itself is built on.
 
 ## Verifying the package, not just the demo

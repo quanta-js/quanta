@@ -64,7 +64,9 @@ export function mountReactivityPlayground(root: HTMLElement) {
             state.a++;
             state.b++;
         });
-        pushLog(`2 writes inside batchEffects → effect ran ${effectRuns - before} time(s)`);
+        pushLog(
+            `2 writes inside batchEffects → effect ran ${effectRuns - before} time(s)`,
+        );
     });
 
     // effectScope groups effects so they can all be torn down together —
@@ -86,6 +88,8 @@ export function mountReactivityPlayground(root: HTMLElement) {
 
     root.querySelector('[data-stop-scope]')!.addEventListener('click', () => {
         scope.stop();
-        pushLog('scope stopped — nested.c++ will no longer move the counter above');
+        pushLog(
+            'scope stopped — nested.c++ will no longer move the counter above',
+        );
     });
 }
