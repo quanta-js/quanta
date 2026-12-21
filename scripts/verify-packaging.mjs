@@ -96,8 +96,13 @@ try {
     /* ---------------------------------------------------------------- *
      * 1. Pack the tarballs, exactly as the publish workflow does
      * ---------------------------------------------------------------- */
-    for (const file of MANIFESTS) snapshots.set(file, readFileSync(file, 'utf8'));
-    run('node', [join(ROOT, 'scripts', 'resolve-workspace-protocols.mjs')], ROOT);
+    for (const file of MANIFESTS)
+        snapshots.set(file, readFileSync(file, 'utf8'));
+    run(
+        'node',
+        [join(ROOT, 'scripts', 'resolve-workspace-protocols.mjs')],
+        ROOT,
+    );
 
     const tarballs = {};
     for (const name of PACKAGES) {
@@ -320,7 +325,10 @@ createStore('shadow', { state: () => ({ a: 1 }), getters: { a: (s) => s.a } });
     );
     const assets = join(prod, 'dist', 'assets');
     const bundle = readFileSync(
-        join(assets, readdirSync(assets).find((f) => f.endsWith('.js'))),
+        join(
+            assets,
+            readdirSync(assets).find((f) => f.endsWith('.js')),
+        ),
         'utf8',
     );
     if (bundle.includes('process.env.NODE_ENV')) {
@@ -423,7 +431,11 @@ createStore('shadow', { state: () => ({ a: 1 }), getters: { a: (s) => s.a } });
 
     // And the subpath must still genuinely reach it, or the check above is
     // passing for the wrong reason.
-    if (!reachableBareImports(join(reactDist, 'devtools.js')).has('@quantajs/devtools')) {
+    if (
+        !reachableBareImports(join(reactDist, 'devtools.js')).has(
+            '@quantajs/devtools',
+        )
+    ) {
         throw new Error(
             'the @quantajs/react/devtools entry does not reach @quantajs/devtools; ' +
                 'the panel cannot work from there',
@@ -717,7 +729,11 @@ export class Doubled extends LitElement {
             },
         }),
     );
-    run('npm', ['install', '--no-audit', '--no-fund', '--legacy-peer-deps'], astroApp);
+    run(
+        'npm',
+        ['install', '--no-audit', '--no-fund', '--legacy-peer-deps'],
+        astroApp,
+    );
     writeFileSync(
         join(astroApp, 'check.mjs'),
         `import quanta from '@quantajs/astro';
@@ -739,7 +755,9 @@ console.log('astro integration, middleware and client: ok');
 
     log('\npackaging verification passed');
 } catch (error) {
-    process.stderr.write(`\npackaging verification FAILED\n\n${error.message}\n`);
+    process.stderr.write(
+        `\npackaging verification FAILED\n\n${error.message}\n`,
+    );
     process.exitCode = 1;
 } finally {
     // Restore before anything else — leaving resolved versions in the working

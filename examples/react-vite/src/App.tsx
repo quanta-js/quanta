@@ -52,7 +52,9 @@ function TaxTotal() {
 function AddItemForm() {
     const cart = useQuantaActions(useCartStore);
     return (
-        <button onClick={() => cart.add('Widget', 9.99)}>Add a widget — $9.99</button>
+        <button onClick={() => cart.add('Widget', 9.99)}>
+            Add a widget — $9.99
+        </button>
     );
 }
 
@@ -83,7 +85,9 @@ function CheckoutButton() {
             >
                 {pending ? 'Checking out…' : 'Checkout'}
             </button>
-            {pending && <button onClick={() => cart.checkout.abort()}>Cancel</button>}
+            {pending && (
+                <button onClick={() => cart.checkout.abort()}>Cancel</button>
+            )}
             {error && <span> error: {error.message}</span>}
         </p>
     );

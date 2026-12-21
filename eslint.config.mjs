@@ -23,7 +23,7 @@ export default [
 
         rules: {
             'prettier/prettier': 'error',
-            
+
             // General TS rules
             '@typescript-eslint/no-explicit-any': 'off',
 
@@ -44,6 +44,5 @@ export default [
                 },
             ],
         },
-
     },
 ];
